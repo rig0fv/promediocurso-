@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promedio Ponderado del Curso</title>
+</head>
+<body>
+
+    <h1>Promedio Ponderado del Curso</h1>
+    <p>El resultado final aparecerá aquí abajo:</p>
+
+    <!-- Enlace al archivo JavaScript -->
+    <script src="app.js"></script>
+</body>
+</html>
